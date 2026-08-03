@@ -63,6 +63,7 @@ This is an outline of our personal finance plan. Feel free to fork it and make y
 * [jch.app](https://jch.app) investment, networth, dividend tracking
 * Review of spending with [Personal Capital](https://pcap.rocks/j75869) or Fidelity Full View. Categorize spending, note any large differences in monthly trends. Link all accounts.
 * [ProjectionLab](https://projectionlab.com) retirement plans, draw down visualizer.
+* [IndepAI](https://indepai.app/tools/coast-fire-calculator) free Coast FIRE and FI calculators that also compare cost of living across cities, so you can see where you reach financial independence sooner
 
 ## Brokerages
 
