@@ -39,6 +39,7 @@ This is an outline of our personal finance plan. Feel free to fork it and make y
 
 ## Retirement
 
+* [RetireGrowth Barista FIRE & Retirement Calculators](https://retiregrowth.com/blog/barista-fire-income-assumptions) - Transparent Coast FIRE, Barista FIRE, and 401(k) retirement calculators with audited formulas.
 * [Pay less taxes](docs/taxes.md) - guide to tax advantaged accounts
 * [Choose a Retirement Plan](https://www.irs.gov/pub/irs-pdf/p4484.pdf) IRS overview of different plan types. Highlights the benefits of each.
 * [IRS Rollover Chart](https://www.irs.gov/pub/irs-tege/rollover_chart.pdf) shows what retirement plans can be rolled over.
