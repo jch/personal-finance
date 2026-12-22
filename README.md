@@ -63,6 +63,7 @@ This is an outline of our personal finance plan. Feel free to fork it and make y
 * [jch.app](https://jch.app) investment, networth, dividend tracking
 * Review of spending with [Personal Capital](https://pcap.rocks/j75869) or Fidelity Full View. Categorize spending, note any large differences in monthly trends. Link all accounts.
 * [ProjectionLab](https://projectionlab.com) retirement plans, draw down visualizer.
+* [RetireStudio](https://retirestudio.app) interactive retirement planner with 78-country tax modeling, multi-currency portfolios, and Monte Carlo simulation.
 
 ## Brokerages
 
